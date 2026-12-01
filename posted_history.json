@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://www.bbc.co.uk/iplayer/live/bbcone?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/sport/football/articles/cwe8944d004yo?at_medium=RSS&at_campaign=rss",
     "https://www.skysports.com/football/live-blog/12040/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
     "https://www.bbc.co.uk/sport/football/videos/c5j9m227l42do?at_medium=RSS&at_campaign=rss",
@@ -299,10 +298,10 @@
     "https://www.skysports.com/football/news/12040/13618137/martin-oneill-fuming-by-penalty-decision-in-celtics-3-1-loss-vs-hearts-but-neil-lennon-insists-hoops-not-good-enough",
     "https://www.skysports.com/boxing/news/12040/13617907/aaron-mckenna-vs-jevgenijs-aleksejevs-fight-time-venue-undercard-and-how-to-watch-or-stream-live-on-sky-sports",
     "https://www.skysports.com/football/arsenal-vs-manchester-city/report/559554",
-    "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+    "https://www.skysports.com/darts/news/12040/13618528/luke-littler-wanted-someone-different-after-being-drawn-against-christian-kist-at-world-darts-championship"
   ],
   "titles": [
-    "Match of the Day",
     "'Fragile' and 'miles off it' - Alonso's Chelsea honeymoon is over",
     "Spurs latest: 'Williams-Barnett has to be given assist for my goal!' says Solanke",
     "Villa's home woes continue as Sunderland earn point",
@@ -601,6 +600,7 @@
     "Celtic 'not good enough' as O'Neill left fuming by penalty call in Hearts defeat",
     "All you need to know: McKenna world title bill from 4pm on Friday",
     "Man City denied late penalty by VAR in stormy draw with Arsenal",
-    "Brazil legend Neymar passes 500 career goals"
+    "Brazil legend Neymar passes 500 career goals",
+    "Littler wanted different draw for World Darts Championship"
   ]
 }
